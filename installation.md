@@ -1,2 +1,2 @@
 ## Installation with git  
-`git clone https://github.com/fredi-python/ChatTK.git`
+```git clone https://github.com/fredi-python/ChatTK.git```
